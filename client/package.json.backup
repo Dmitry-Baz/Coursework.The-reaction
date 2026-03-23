@@ -1,0 +1,25 @@
+{
+  "name": "html",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  },
+  "owner": {
+    "phone": "+79082065649",
+    "address": "Krasnoyarsk"
+  },
+  "items": [
+    {
+      "id": 1,
+      "price": 34000,
+      "count": 1
+    }
+  ]
+}
