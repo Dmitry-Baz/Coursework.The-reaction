@@ -3,6 +3,13 @@ import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from './CartContext';
 
+
+
+// Добавьте в начало файла
+import logoImg from '../img/header-logo.png'; // или '../assets/header-logo.png'
+
+
+
 const Header = () => {
   const [searchVisible, setSearchVisible] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
@@ -24,7 +31,9 @@ const Header = () => {
         <div className="col">
           <nav className="navbar navbar-expand-sm navbar-light bg-light">
             <Link className="navbar-brand" to="/">
-              <img src="/img/header-logo.png" alt="Bosa Noga" />
+              
+              <img src={logoImg} alt="Bosa Noga" />
+              
             </Link>
 
             <div className="collapse navbar-collapse" id="navbarMain">
